@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alejo1763.github.io/Faro-del-gusto/sitemap.xml
